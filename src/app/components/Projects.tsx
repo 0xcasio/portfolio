@@ -34,7 +34,7 @@ export function Projects() {
       </div>
 
       {/* Desktop View - Grid Cards */}
-      <div className="hidden md:grid md:grid-cols-2 gap-8">
+      <div className="hidden md:grid md:grid-cols-3 gap-6">
         {projects.map((project) => (
           <Card
             key={project.id}

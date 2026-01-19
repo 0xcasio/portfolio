@@ -40,23 +40,6 @@ export default function App() {
           )}
         </AnimatePresence>
       </main>
-
-      {/* Minimal Footer - Only show on Home or always? 
-          User said remove contact section. Footer is fine but maybe minimal. 
-          I'll keep it simple and static or inside the views if needed.
-          For a "native app" feel, usually no footer or sticky footer. 
-          I'll place it outside AnimatePresence so it stays? 
-          Or maybe just remove it as the social links are in Hero. 
-          User didn't explicitly ask to remove footer, but "Contact Section" usually includes footer info.
-          I'll keep a very subtle copyright at the bottom fixed or static.
-      */}
-      <footer className="fixed bottom-4 left-0 right-0 pointer-events-none">
-        <div className="max-w-5xl mx-auto px-6 sm:px-8 text-center text-muted-foreground/30 text-xs">
-          <p>
-            © {new Date().getFullYear()} Marcos.
-          </p>
-        </div>
-      </footer>
     </div>
   );
 }
